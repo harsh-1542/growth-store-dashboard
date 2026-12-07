@@ -1,4 +1,4 @@
-# Growth Store | Sales Overview & Transaction Details Modal (`v3`)
+# Growth Store | Sales Overview & Transaction Details Modal 
 
 Responsive React + Vite dashboard for **Growth Ecommerce Store Global**, featuring the expanded **Sales Overview** layout (KPI cards with trend indicators & sparklines, **Revenue & Order Analytics** dual-series SVG chart, **Top Selling Products** breakdown) and an interactive **Transaction Details Modal**, powered by the supplied `metrics.json` and `transactions.json`.
 
