@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Paid revenue",
+    "value": 15922,
+    "format": "INR"
+  },
+  {
+    "label": "Total orders",
+    "value": 24,
+    "format": "number"
+  },
+  {
+    "label": "Paid orders",
+    "value": 15,
+    "format": "number"
+  },
+  {
+    "label": "Pending orders",
+    "value": 5,
+    "format": "number"
+  }
+]
